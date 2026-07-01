@@ -1,0 +1,9 @@
+# Common entries
+node_modules/
+.env
+*.log
+.DS_Store
+dist/
+build/
+__pycache__/
+*.pyc
